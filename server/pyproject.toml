@@ -1,0 +1,6 @@
+[project]
+name = "sketchup-mcp"
+version = "1.0.0"
+description = "MCP server that lets Claude run Ruby inside a running SketchUp through the SketchUp MCP Bridge extension"
+requires-python = ">=3.11"
+dependencies = ["mcp[cli]"]
